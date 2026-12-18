@@ -1,0 +1,22 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+db.sqlite3
+media/
+staticfiles/
+.venv/
+venv/
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+
+# بيئة محلية وأسرار
+.env
+.env.*
+!.env.example
+
+# نظام
+.DS_Store
+Thumbs.db
