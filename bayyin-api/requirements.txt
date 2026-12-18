@@ -1,0 +1,6 @@
+Django==5.0.14
+djangorestframework==3.17.2
+django-cors-headers==4.4.0
+Pillow==12.3.0
+# للإنتاج على Postgres
+psycopg[binary]==3.2.3
